@@ -1,0 +1,5 @@
+{
+  "name": "AI Sales Agent (Bulgarian)",
+  "description": "Platform for making automated AI sales calls in Bulgarian using Twilio and Gemini.",
+  "requestFramePermissions": ["microphone"]
+}
